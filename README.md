@@ -29,3 +29,11 @@ npx skills add directorhomaidm-ops/claude-code-playbook -g
 ```text
 /claude-code-playbook 7
 ```
+
+<div dir="rtl">
+
+## الرخصة
+
+[MIT](LICENSE): لك أن تستعمل المهارة وتعدّلها وتعيد نشرها، بشرط إبقاء نص الرخصة معها. تشمل الرخصة ملفات هذا المستودع فقط، لا الفيديو الأصلي.
+
+</div>
